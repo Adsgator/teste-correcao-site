@@ -16,6 +16,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 // import Header from '../components/sections/Header.astro';
 // import Hero from '../components/sections/Hero.astro';
 // import Footer from '../components/sections/Footer.astro';
+
+const waNumber = import.meta.env.PUBLIC_WA_NUMBER || 'SEUNUMERO';
 ---
 
 <BaseLayout>
@@ -26,6 +28,17 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     {/* TODO: adicione as seções da página aqui.
         O Hero deve ter id="hero-section" para o botão WhatsApp funcionar. */}
     {/* <Hero /> */}
+    <section class="mx-auto max-w-xl px-6 py-24 text-center">
+      <h1 class="text-2xl font-bold">[TESTE] Site de teste da correção</h1>
+      <a
+        href={`whatsapp://send?phone=${waNumber}&text=Ol%C3%A1!%20Vi%20o%20site`}
+        data-tracking="secao-cta"
+        data-section="secao"
+        class="mt-6 inline-block rounded-full bg-wa px-6 py-3 font-semibold text-white"
+      >
+        Chamar no WhatsApp
+      </a>
+    </section>
   </main>
 
   {/* TODO: adicione Footer vindo da biblioteca Astroteca (id="footer") */}
