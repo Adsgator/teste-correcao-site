@@ -64,7 +64,7 @@ export default function CookieBanner() {
         transition={{ duration: 0.3 }}
       >
         <p className="font-sans text-sm text-white/80 leading-relaxed mb-4">
-          Usamos cookies para melhorar sua experiência e para fins de análise e publicidade. Você pode aceitar ou recusar.
+          Usamos cookies para melhorar sua experiência e para fins de análise e publicidade. Você pode aceitar ou recusar quando quiser.
         </p>
         <div className="flex gap-3">
           <button
